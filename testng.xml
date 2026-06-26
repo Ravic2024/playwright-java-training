@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Playwright Java Training Suite" parallel="classes" thread-count="3" verbose="1">
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+        <listener class-name="com.company.training.listeners.AllureAttachmentListener"/>
+    </listeners>
+    <test name="Module 2 and Module 3">
+        <classes>
+            <class name="com.company.training.tests.Module2FundamentalsTest"/>
+            <class name="com.company.training.tests.Module3ElementsTest"/>
+            <class name="com.company.training.tests.Module3AdvancedTest"/>
+        </classes>
+    </test>
+</suite>
